@@ -1,0 +1,1 @@
+Neovim Lua script accepting an env template path arg that toggles cursorline visibility on focus, with -q silencing stderr diagnostics.
